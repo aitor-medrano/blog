@@ -1,0 +1,323 @@
+{
+  "tipo": "top-del-anio",
+  "version": 1,
+  "fecha": "2026-12-31",
+  "cat": "videojuegos",
+  "anio": 2026,
+  "formato": "16:9",
+  "tema": {
+    "videojuegos": 0,
+    "peliculas": 2,
+    "series": 1
+  },
+  "listas": {
+    "videojuegos": [
+      {
+        "titulo": "Nioh 3",
+        "anio": "2026",
+        "img": "https://upload.wikimedia.org/wikipedia/en/d/db/Nioh_3_cover_art_2026.jpg",
+        "fuente": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nioh_3"
+      },
+      {
+        "titulo": "Clair Obscur: Expedition 33",
+        "anio": "2025",
+        "img": "https://upload.wikimedia.org/wikipedia/en/5/5a/Clair_Obscur%2C_Expedition_33_Cover_1.webp",
+        "fuente": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Clair_Obscur%3A_Expedition_33"
+      },
+      {
+        "titulo": "Gears of War: E-Day",
+        "anio": "2026",
+        "img": "https://upload.wikimedia.org/wikipedia/en/9/9e/Gears_of_War_E-Day_cover_art.png",
+        "fuente": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gears_of_War%3A_E-Day"
+      },
+      {
+        "titulo": "Resonance: A Plague Tale Legacy",
+        "anio": "2026",
+        "img": "https://upload.wikimedia.org/wikipedia/en/9/95/Resonance_cover_art.jpg",
+        "fuente": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Resonance%3A_A_Plague_Tale_Legacy"
+      },
+      {
+        "titulo": "Vampire Survivors",
+        "anio": "2022",
+        "img": "https://upload.wikimedia.org/wikipedia/en/e/e6/Vampire_Survivors_key_art.jpg",
+        "fuente": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vampire_Survivors"
+      },
+      {
+        "titulo": "Ghost of Tsushima",
+        "anio": "2020",
+        "img": "https://upload.wikimedia.org/wikipedia/en/b/b6/Ghost_of_Tsushima.jpg",
+        "fuente": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ghost_of_Tsushima"
+      },
+      {
+        "titulo": "Lego Batman: Legacy of the Dark Knight",
+        "anio": "2026",
+        "img": "https://upload.wikimedia.org/wikipedia/en/8/83/Lego_Batman_Legacy_of_the_Dark_Knight_cover_art.jpg",
+        "fuente": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lego_Batman%3A_Legacy_of_the_Dark_Knight"
+      },
+      {
+        "titulo": "Kena: Bridge of Spirits",
+        "anio": "2021",
+        "img": "https://upload.wikimedia.org/wikipedia/en/6/65/Kena_Bridge_of_Spirits_key_art.jpg",
+        "fuente": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kena%3A_Bridge_of_Spirits"
+      },
+      {
+        "titulo": "Alan Wake",
+        "anio": "2010",
+        "img": "https://upload.wikimedia.org/wikipedia/en/1/1f/Alan_Wake_Game_Cover.jpg",
+        "fuente": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alan_Wake"
+      },
+      {
+        "titulo": "Gears of War",
+        "anio": "2006",
+        "img": "https://upload.wikimedia.org/wikipedia/en/8/82/Gears_of_war_cover_art.jpg",
+        "fuente": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gears_of_War_(video_game)"
+      },
+      {
+        "titulo": "Planet of Lana II",
+        "anio": "2026",
+        "img": "https://upload.wikimedia.org/wikipedia/en/f/fb/Planet_of_Lana_II_cover_art.jpg",
+        "fuente": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Planet_of_Lana_II"
+      }
+    ],
+    "peliculas": [
+      {
+        "titulo": "La Odisea",
+        "anio": "2026",
+        "img": "https://upload.wikimedia.org/wikipedia/en/9/90/The_Odyssey_%282026_film%29_poster.jpg",
+        "fuente": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Odyssey_(2026_film)"
+      },
+      {
+        "titulo": "Project Hail Mary",
+        "anio": "2026",
+        "img": "https://upload.wikimedia.org/wikipedia/en/3/3b/Project_Hail_Mary_poster.jpg",
+        "fuente": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Project_Hail_Mary_(film)"
+      },
+      {
+        "titulo": "Hamnet",
+        "anio": "2025",
+        "img": "https://upload.wikimedia.org/wikipedia/en/1/1f/Hamnet_film_poster.jpeg",
+        "fuente": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hamnet_(film)"
+      },
+      {
+        "titulo": "El ser querido",
+        "anio": "2026",
+        "img": "https://upload.wikimedia.org/wikipedia/en/b/b1/The_Beloved_%282026_film%29_poster.jpg",
+        "fuente": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Beloved_(2026_film)"
+      },
+      {
+        "titulo": "Rental Family",
+        "anio": "2025",
+        "img": "https://upload.wikimedia.org/wikipedia/en/c/c1/Rental_Family_poster.jpg",
+        "fuente": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rental_Family"
+      },
+      {
+        "titulo": "Weapons",
+        "anio": "2025",
+        "img": "https://upload.wikimedia.org/wikipedia/en/6/6d/Weapons_film_2025.jpeg",
+        "fuente": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Weapons_(2025_film)"
+      },
+      {
+        "titulo": "Avengers: Doomsday",
+        "anio": "2026",
+        "img": "https://upload.wikimedia.org/wikipedia/en/e/ee/Avengers_Doomsday_poster.jpg",
+        "fuente": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday"
+      },
+      {
+        "titulo": "Sinners",
+        "anio": "2025",
+        "img": "https://upload.wikimedia.org/wikipedia/en/5/5f/Sinners_%282025_film%29_poster.jpg",
+        "fuente": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sinners_(2025_film)"
+      },
+      {
+        "titulo": "La bola negra",
+        "anio": "2026",
+        "img": "https://upload.wikimedia.org/wikipedia/en/1/15/La_Bola_Negra_Teaser.jpg",
+        "fuente": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/La_bola_negra"
+      },
+      {
+        "titulo": "La vida de Chuck",
+        "anio": "2024",
+        "img": "https://upload.wikimedia.org/wikipedia/en/d/dc/The_Life_of_Chuck_official_poster.jpeg",
+        "fuente": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Life_of_Chuck"
+      },
+      {
+        "titulo": "Las ovejas detectives",
+        "anio": "2026",
+        "img": "https://upload.wikimedia.org/wikipedia/en/8/8f/The_Sheep_Detectives_poster.jpg",
+        "fuente": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Sheep_Detectives"
+      },
+      {
+        "titulo": "Anniversary",
+        "anio": "2025",
+        "img": "https://upload.wikimedia.org/wikipedia/en/9/95/Anniversary_2025_poster.jpg",
+        "fuente": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Anniversary_(2025_film)"
+      },
+      {
+        "titulo": "Tenzing",
+        "anio": "2026",
+        "img": "https://upload.wikimedia.org/wikipedia/en/6/64/Tenzing_poster.jpeg",
+        "fuente": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tenzing_(film)"
+      },
+      {
+        "titulo": "Spider-Man: Brand New Day",
+        "anio": "2026",
+        "img": "https://upload.wikimedia.org/wikipedia/en/9/9a/Spider-Man_Brand_New_Day_poster.jpg",
+        "fuente": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Spider-Man%3A_Brand_New_Day"
+      },
+      {
+        "titulo": "28 Years Later: The Bone Temple",
+        "anio": "2026",
+        "img": "https://upload.wikimedia.org/wikipedia/en/b/b8/28_Years_Later%2C_The_Bone_Temple_poster.jpg",
+        "fuente": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/28_Years_Later%3A_The_Bone_Temple"
+      }
+    ],
+    "series": [
+      {
+        "titulo": "Ted Lasso",
+        "anio": "2020",
+        "img": "https://static.tvmaze.com/uploads/images/original_untouched/634/1585930.jpg",
+        "mini": "https://static.tvmaze.com/uploads/images/medium_portrait/634/1585930.jpg",
+        "fuente": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/44458/ted-lasso"
+      },
+      {
+        "titulo": "Pluribus",
+        "anio": "2025",
+        "img": "https://static.tvmaze.com/uploads/images/original_untouched/592/1481086.jpg",
+        "mini": "https://static.tvmaze.com/uploads/images/medium_portrait/592/1481086.jpg",
+        "fuente": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/86175/pluribus"
+      },
+      {
+        "titulo": "Blue Lights",
+        "anio": "2023",
+        "img": "https://static.tvmaze.com/uploads/images/original_untouched/643/1608840.jpg",
+        "mini": "https://static.tvmaze.com/uploads/images/medium_portrait/643/1608840.jpg",
+        "fuente": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/54401/blue-lights"
+      },
+      {
+        "titulo": "Celeste",
+        "anio": "2024",
+        "img": "https://static.tvmaze.com/uploads/images/original_untouched/544/1360461.jpg",
+        "mini": "https://static.tvmaze.com/uploads/images/medium_portrait/544/1360461.jpg",
+        "fuente": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/80890/celeste"
+      },
+      {
+        "titulo": "The Diplomat",
+        "anio": "2023",
+        "img": "https://static.tvmaze.com/uploads/images/original_untouched/646/1615567.jpg",
+        "mini": "https://static.tvmaze.com/uploads/images/medium_portrait/646/1615567.jpg",
+        "fuente": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/60213/the-diplomat"
+      },
+      {
+        "titulo": "Shrinking",
+        "anio": "2023",
+        "img": "https://static.tvmaze.com/uploads/images/original_untouched/610/1527402.jpg",
+        "mini": "https://static.tvmaze.com/uploads/images/medium_portrait/610/1527402.jpg",
+        "fuente": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/58323/shrinking"
+      },
+      {
+        "titulo": "Silo",
+        "anio": "2023",
+        "img": "https://static.tvmaze.com/uploads/images/original_untouched/631/1577677.jpg",
+        "mini": "https://static.tvmaze.com/uploads/images/medium_portrait/631/1577677.jpg",
+        "fuente": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/38052/silo"
+      },
+      {
+        "titulo": "Se tiene que morir mucha gente",
+        "anio": "2026",
+        "img": "https://static.tvmaze.com/uploads/images/original_untouched/622/1557427.jpg",
+        "mini": "https://static.tvmaze.com/uploads/images/medium_portrait/622/1557427.jpg",
+        "fuente": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/91603/se-tiene-que-morir-mucha-gente"
+      },
+      {
+        "titulo": "Young Sherlock",
+        "anio": "2026",
+        "img": "https://static.tvmaze.com/uploads/images/original_untouched/616/1540834.jpg",
+        "mini": "https://static.tvmaze.com/uploads/images/medium_portrait/616/1540834.jpg",
+        "fuente": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/77427/young-sherlock"
+      },
+      {
+        "titulo": "Slow Horses",
+        "anio": "2022",
+        "img": "https://static.tvmaze.com/uploads/images/original_untouched/641/1604425.jpg",
+        "mini": "https://static.tvmaze.com/uploads/images/medium_portrait/641/1604425.jpg",
+        "fuente": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/45039/slow-horses"
+      },
+      {
+        "titulo": "Matar a un Oso",
+        "anio": "2026",
+        "img": "https://static.tvmaze.com/uploads/images/original_untouched/656/1641914.jpg",
+        "mini": "https://static.tvmaze.com/uploads/images/medium_portrait/656/1641914.jpg",
+        "fuente": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/96204/matar-a-un-oso"
+      },
+      {
+        "titulo": "Marvel's Daredevil",
+        "anio": "2015",
+        "img": "https://static.tvmaze.com/uploads/images/original_untouched/171/429391.jpg",
+        "mini": "https://static.tvmaze.com/uploads/images/medium_portrait/171/429391.jpg",
+        "fuente": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/1369/marvels-daredevil"
+      },
+      {
+        "titulo": "The Night Manager",
+        "anio": "2016",
+        "img": "https://static.tvmaze.com/uploads/images/original_untouched/606/1515144.jpg",
+        "mini": "https://static.tvmaze.com/uploads/images/medium_portrait/606/1515144.jpg",
+        "fuente": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/2285/the-night-manager"
+      },
+      {
+        "titulo": "HPI",
+        "anio": "2021",
+        "img": "https://static.tvmaze.com/uploads/images/original_untouched/310/775589.jpg",
+        "mini": "https://static.tvmaze.com/uploads/images/medium_portrait/310/775589.jpg",
+        "fuente": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/54780/hpi"
+      },
+      {
+        "titulo": "Yakarta",
+        "anio": "2025",
+        "img": "https://static.tvmaze.com/uploads/images/original_untouched/599/1498182.jpg",
+        "mini": "https://static.tvmaze.com/uploads/images/medium_portrait/599/1498182.jpg",
+        "fuente": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/88460/yakarta"
+      }
+    ]
+  }
+}
